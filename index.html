@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="WikiExplorer - Modern Wikipedia Search Application"
+    >
+
+    <title>WikiExplorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="brand">
+            <div class="brand-logo">W</div>
+
+            <div>
+                <h2>WikiExplorer</h2>
+                <small>Explore knowledge</small>
+            </div>
+        </div>
+
+        <div class="nav-buttons">
+
+            <button
+                id="randomBtn"
+                class="nav-button">
+                🎲 Random
+            </button>
+
+            <button
+                id="themeBtn"
+                class="theme-button">
+                🌙
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-logo">
+                W
+            </div>
+
+            <h1>
+                Explore the world's knowledge
+            </h1>
+
+            <p>
+                Search millions of Wikipedia articles instantly.
+            </p>
+
+
+            <!-- SEARCH -->
+            <div class="search-wrapper">
+
+                <div class="search-box">
+
+                    <span class="search-symbol">
+                        🔍
+                    </span>
+
+                    <input
+                        id="searchInput"
+                        type="text"
+                        placeholder="Search Wikipedia..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        id="clearBtn"
+                        class="clear-button"
+                        type="button">
+                        ✕
+                    </button>
+
+                    <button
+                        id="searchBtn"
+                        class="search-button"
+                        type="button">
+                        Search
+                    </button>
+
+                </div>
+
+
+                <!-- SUGGESTIONS -->
+                <div
+                    id="suggestions"
+                    class="suggestions">
+                </div>
+
+            </div>
+
+
+            <!-- POPULAR SEARCH -->
+            <div class="popular">
+
+                <span>Try:</span>
+
+                <button class="popular-button">
+                    Artificial Intelligence
+                </button>
+
+                <button class="popular-button">
+                    India
+                </button>
+
+                <button class="popular-button">
+                    Space
+                </button>
+
+                <button class="popular-button">
+                    Computer Science
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPLICATION -->
+    <main class="app-container">
+
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-card">
+
+                <h3>Explore</h3>
+
+                <button
+                    class="menu-button active"
+                    data-page="results">
+                    🔎 Results
+                </button>
+
+                <button
+                    class="menu-button"
+                    data-page="history">
+                    🕘 History
+                </button>
+
+                <button
+                    class="menu-button"
+                    data-page="favorites">
+                    ⭐ Favorites
+                </button>
+
+            </div>
+
+
+            <div class="sidebar-card">
+
+                <h3>About</h3>
+
+                <p>
+                    A student-built Wikipedia search
+                    application using the MediaWiki API.
+                </p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- CONTENT -->
+        <section class="content">
+
+
+            <!-- RESULTS PAGE -->
+            <section
+                id="resultsPage"
+                class="page">
+
+                <div class="page-header">
+
+                    <div>
+
+                        <h2 id="resultsTitle">
+                            Search Wikipedia
+                        </h2>
+
+                        <p id="resultsDescription">
+                            Enter a topic above to begin.
+                        </p>
+
+                    </div>
+
+                    <span id="resultCount"></span>
+
+                </div>
+
+
+                <!-- LOADING -->
+                <div
+                    id="loading"
+                    class="loading">
+
+                    <div class="spinner"></div>
+
+                    <p>
+                        Searching Wikipedia...
+                    </p>
+
+                </div>
+
+
+                <!-- ERROR -->
+                <div
+                    id="error"
+                    class="error">
+                </div>
+
+
+                <!-- RESULTS -->
+                <div
+                    id="results"
+                    class="results">
+                </div>
+
+
+                <!-- LOAD MORE -->
+                <button
+                    id="loadMore"
+                    class="load-more">
+                    Load More
+                </button>
+
+            </section>
+
+
+            <!-- HISTORY PAGE -->
+            <section
+                id="historyPage"
+                class="page hidden">
+
+                <div class="page-header">
+
+                    <div>
+
+                        <h2>Search History</h2>
+
+                        <p>
+                            Your recent searches
+                        </p>
+
+                    </div>
+
+                    <button
+                        id="clearHistory"
+                        class="danger-button">
+                        Clear All
+                    </button>
+
+                </div>
+
+                <div
+                    id="history"
+                    class="history">
+                </div>
+
+            </section>
+
+
+            <!-- FAVORITES PAGE -->
+            <section
+                id="favoritesPage"
+                class="page hidden">
+
+                <div class="page-header">
+
+                    <div>
+
+                        <h2>Favorites</h2>
+
+                        <p>
+                            Your saved articles
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div
+                    id="favorites"
+                    class="results">
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <strong>WikiExplorer</strong>
+
+        <p>
+            Powered by Wikipedia
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
